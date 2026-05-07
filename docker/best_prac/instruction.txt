@@ -1,0 +1,29 @@
+Dockerfile original:
+
+---
+#
+# NOTE: THIS DOCKERFILE IS GENERATED VIA "update.sh"
+#
+# PLEASE DO NOT EDIT IT DIRECTLY.
+#
+FROM debian:bullseye-slim
+
+LABEL maintainer="NGINX Docker Maintainers <docker-maint@nginx.com>"
+
+
+ENV NGINX_VERSION   1.23.0
+ENV NJS_VERSION     0.7.5
+ENV PKG_RELEASE     1~bullseye
+---
+
+$ docker build . -t nginx-test
+
+$ docker images
+
+$ docker run -it --rm nginx-test /bin/bash
+
+docker run -dt nginx-test
+
+docker exec -u 0 -it nombre_contenedor /bin/bash
+
+Nuevo Dockerfile
